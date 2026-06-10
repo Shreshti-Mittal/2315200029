@@ -1,0 +1,1 @@
+The campus notification platform supports three types of notifications: Placement, Event, and Result. The API is designed around REST principles with predictable resource naming, consistent JSON schemas, and JWT-based authentication.
